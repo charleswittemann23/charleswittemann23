@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-11-27 23:53:37 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-11-28 22:21:57 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048516b458d1409d938dad4e3ba2c" alt="Album Cover" width="48" height="48" /> [Dine N'Dash](https://open.spotify.com/track/22a006OJm48zH87SkPpSVx) — The Strokes
-2. <img src="https://i.scdn.co/image/ab6742d3000052b76fd57f0034dabc329aa2b748" alt="Album Cover" width="48" height="48" /> [Doritos & Fritos](https://open.spotify.com/track/56qTYWmlOjbYq3rJz5UWKi) — 100 gecs
+1. <img src="https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0" alt="Album Cover" width="48" height="48" /> [Someone Great](https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW) — LCD Soundsystem
+2. <img src="https://i.scdn.co/image/ab67616d00004851fbecc7ddcbffd09181ce01ba" alt="Album Cover" width="48" height="48" /> [Marianne](https://open.spotify.com/track/6OciU5g0hekPBP9MqbCKFs) — Fontaines D.C.
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
