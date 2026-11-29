@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-11-28 22:21:57 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-11-29 22:27:23 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0" alt="Album Cover" width="48" height="48" /> [Someone Great](https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW) — LCD Soundsystem
-2. <img src="https://i.scdn.co/image/ab67616d00004851fbecc7ddcbffd09181ce01ba" alt="Album Cover" width="48" height="48" /> [Marianne](https://open.spotify.com/track/6OciU5g0hekPBP9MqbCKFs) — Fontaines D.C.
+1. <img src="https://i.scdn.co/image/ab67616d00004851587227ac29ff1f83ccbd1623" alt="Album Cover" width="48" height="48" /> [Superconnected](https://open.spotify.com/track/2bxBLUIJhTHavO2FKP23Qb) — Broken Social Scene
+2. <img src="https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0" alt="Album Cover" width="48" height="48" /> [All My Friends](https://open.spotify.com/track/2Ud3deeqLAG988pfW0Kwcl) — LCD Soundsystem
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
