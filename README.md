@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-11-29 22:27:23 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-01 06:23:56 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851587227ac29ff1f83ccbd1623" alt="Album Cover" width="48" height="48" /> [Superconnected](https://open.spotify.com/track/2bxBLUIJhTHavO2FKP23Qb) — Broken Social Scene
-2. <img src="https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0" alt="Album Cover" width="48" height="48" /> [All My Friends](https://open.spotify.com/track/2Ud3deeqLAG988pfW0Kwcl) — LCD Soundsystem
+1. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [Together (feat. Nikki Nair, Jessy Lanza & Prentiss)](https://open.spotify.com/track/2o9FRHJ2RfZXmEt2W0bW00) — The Avalanches, Nikki Nair, Jessy Lanza, Prentiss
+2. <img src="https://i.scdn.co/image/ab6742d3000052b7c37e75dea4a6106674d0fcb5" alt="Album Cover" width="48" height="48" /> [NO LOLITA SHIT](https://open.spotify.com/track/1SwwN0ExhyVC6fpUN6unXw) — Veronica Everheart
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
