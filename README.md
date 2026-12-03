@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-02 13:32:30 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-03 17:47:52 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d0000485119c446121fcfc0dc1f62b2d6" alt="Album Cover" width="48" height="48" /> [Vegas - 2023 Remaster](https://open.spotify.com/track/2KgWGc5KgyNS0scSS6KLmJ) — Big Thief
-2. <img src="https://i.scdn.co/image/ab67616d0000485119c446121fcfc0dc1f62b2d6" alt="Album Cover" width="48" height="48" /> [Masterpiece - 2023 Remaster](https://open.spotify.com/track/03fbvOUMV0CP6BYuqw06Za) — Big Thief
+1. <img src="https://i.scdn.co/image/ab67616d00004851f64d1c0adea1b4a4d86b1844" alt="Album Cover" width="48" height="48" /> [Smile The Day After Today](https://open.spotify.com/track/3d2IeXv14uLNn8LyBAuOEI) — Black Moth Super Rainbow
+2. <img src="https://i.scdn.co/image/ab67616d00004851e5cf06ced0b837c6f16c5a6a" alt="Album Cover" width="48" height="48" /> [Monique The Freak](https://open.spotify.com/track/5am7uG9dju3R0lkwlklJrQ) — Ween
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
