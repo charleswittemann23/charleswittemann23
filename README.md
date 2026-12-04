@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-03 17:47:52 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-04 22:58:20 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851f64d1c0adea1b4a4d86b1844" alt="Album Cover" width="48" height="48" /> [Smile The Day After Today](https://open.spotify.com/track/3d2IeXv14uLNn8LyBAuOEI) — Black Moth Super Rainbow
-2. <img src="https://i.scdn.co/image/ab67616d00004851e5cf06ced0b837c6f16c5a6a" alt="Album Cover" width="48" height="48" /> [Monique The Freak](https://open.spotify.com/track/5am7uG9dju3R0lkwlklJrQ) — Ween
+1. <img src="https://i.scdn.co/image/ab67616d00004851608c444310857c06bdc65361" alt="Album Cover" width="48" height="48" /> [Heavy Bend](https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs) — Big Thief
+2. <img src="https://i.scdn.co/image/ab67616d00004851608c444310857c06bdc65361" alt="Album Cover" width="48" height="48" /> [Little Things](https://open.spotify.com/track/5ZlfX4evbtQtONINsLADDR) — Big Thief
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
