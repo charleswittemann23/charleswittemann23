@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-04 22:58:20 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-05 22:34:49 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851608c444310857c06bdc65361" alt="Album Cover" width="48" height="48" /> [Heavy Bend](https://open.spotify.com/track/6qopJBPesEVIrIT0qMtbNs) — Big Thief
-2. <img src="https://i.scdn.co/image/ab67616d00004851608c444310857c06bdc65361" alt="Album Cover" width="48" height="48" /> [Little Things](https://open.spotify.com/track/5ZlfX4evbtQtONINsLADDR) — Big Thief
+1. <img src="https://i.scdn.co/image/ab67616d00004851423ed6dcc25a665806ded0c0" alt="Album Cover" width="48" height="48" /> [Blow The Speaker .](https://open.spotify.com/track/27P75rHB4CvezhpyTJvn18) — fakemink
+2. <img src="https://i.scdn.co/image/ab67616d0000485120317b5b8928c25ba9b3e498" alt="Album Cover" width="48" height="48" /> [What Now ?](https://open.spotify.com/track/2cQljIHojHcH6jgTFwXVqq) — fakemink
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
