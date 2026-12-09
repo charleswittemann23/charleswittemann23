@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-08 04:47:21 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-09 01:38:32 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851e6272ad26e7a55bc342a6dd0" alt="Album Cover" width="48" height="48" /> [New York, I Love You but You're Bringing Me Down](https://open.spotify.com/track/5rAff9XfcWx7rguN3t0fkW) — LCD Soundsystem
-2. <img src="https://i.scdn.co/image/ab67616d00004851eeb6db11310ea7159381cfdb" alt="Album Cover" width="48" height="48" /> [Shark Smile](https://open.spotify.com/track/6OZ550Rtz3nCNmYRpjpnjp) — Big Thief
+1. <img src="https://i.scdn.co/image/ab67616d00004851fe6211303e796f3d5b7a0e02" alt="Album Cover" width="48" height="48" /> [Fifty-fifty Clown](https://open.spotify.com/track/2vDC9iyQpY3EsioJD8pRiW) — Cocteau Twins
+2. <img src="https://i.scdn.co/image/ab67616d00004851abad98aa732148f2682fa687" alt="Album Cover" width="48" height="48" /> [Track X](https://open.spotify.com/track/6jezfOPKkARrn1J8AwHTE4) — Black Country, New Road
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
