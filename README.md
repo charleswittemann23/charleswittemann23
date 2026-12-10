@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-09 01:38:32 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-10 06:03:40 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851fe6211303e796f3d5b7a0e02" alt="Album Cover" width="48" height="48" /> [Fifty-fifty Clown](https://open.spotify.com/track/2vDC9iyQpY3EsioJD8pRiW) — Cocteau Twins
-2. <img src="https://i.scdn.co/image/ab67616d00004851abad98aa732148f2682fa687" alt="Album Cover" width="48" height="48" /> [Track X](https://open.spotify.com/track/6jezfOPKkARrn1J8AwHTE4) — Black Country, New Road
+1. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [Vida (feat. Erick the Architect)](https://open.spotify.com/track/7n2ILXgKyD8U04CucA54Pm) — The Avalanches, Erick the Architect
+2. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [3D Glasses Not Included](https://open.spotify.com/track/6HW3zfKdaT8OMUVWja5aKp) — The Avalanches
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
