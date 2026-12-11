@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-10 06:03:40 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-11 07:54:35 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [Vida (feat. Erick the Architect)](https://open.spotify.com/track/7n2ILXgKyD8U04CucA54Pm) — The Avalanches, Erick the Architect
-2. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [3D Glasses Not Included](https://open.spotify.com/track/6HW3zfKdaT8OMUVWja5aKp) — The Avalanches
+1. <img src="https://i.scdn.co/image/ab67616d000048515ad8ab24fd5d0988af1f6fb7" alt="Album Cover" width="48" height="48" /> [Live! from the Kitchen Table](https://open.spotify.com/track/70YS0OCo66lmeeOGBeh3eH) — McKinley Dixon, Ghais Guevara
+2. <img src="https://i.scdn.co/image/ab67616d0000485189bbd5445f2b4286a6cec71d" alt="Album Cover" width="48" height="48" /> [Edie](https://open.spotify.com/track/7o49CS93R9xi3DB98cNct5) — Paulie Swan
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
