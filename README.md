@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-11 07:54:35 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-12 08:00:16 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048515ad8ab24fd5d0988af1f6fb7" alt="Album Cover" width="48" height="48" /> [Live! from the Kitchen Table](https://open.spotify.com/track/70YS0OCo66lmeeOGBeh3eH) — McKinley Dixon, Ghais Guevara
-2. <img src="https://i.scdn.co/image/ab67616d0000485189bbd5445f2b4286a6cec71d" alt="Album Cover" width="48" height="48" /> [Edie](https://open.spotify.com/track/7o49CS93R9xi3DB98cNct5) — Paulie Swan
+1. <img src="https://i.scdn.co/image/ab67616d00004851ad0dbb36cb180aab1a3e17ae" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) — Don Toliver, Tame Impala, FKA twigs
+2. <img src="https://i.scdn.co/image/ab67616d00004851167d98e6527ea78bef2353ca" alt="Album Cover" width="48" height="48" /> [Blue Guitar](https://open.spotify.com/track/09xyGdIBVYtRHk2Wx6kkPy) — Helen Merrill
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
