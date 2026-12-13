@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-12 08:00:16 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-13 06:12:29 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851ad0dbb36cb180aab1a3e17ae" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF) — Don Toliver, Tame Impala, FKA twigs
-2. <img src="https://i.scdn.co/image/ab67616d00004851167d98e6527ea78bef2353ca" alt="Album Cover" width="48" height="48" /> [Blue Guitar](https://open.spotify.com/track/09xyGdIBVYtRHk2Wx6kkPy) — Helen Merrill
+1. <img src="https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) — Don Toliver, Tame Impala, FKA twigs
+2. <img src="https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) — Don Toliver, Tame Impala, FKA twigs
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
