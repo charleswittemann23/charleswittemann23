@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-13 06:12:29 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-14 06:02:59 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) — Don Toliver, Tame Impala, FKA twigs
-2. <img src="https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26" alt="Album Cover" width="48" height="48" /> [VOGUE (feat. Tame Impala & FKA Twigs)](https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo) — Don Toliver, Tame Impala, FKA twigs
+1. <img src="https://i.scdn.co/image/ab67616d0000485109ecd64bc2fea76fa27108d8" alt="Album Cover" width="48" height="48" /> [Alcan Road](https://open.spotify.com/track/0EF1hrI0LKOtzuJVCNRn6s) — Ween
+2. <img src="https://i.scdn.co/image/ab67616d00004851e5cf06ced0b837c6f16c5a6a" alt="Album Cover" width="48" height="48" /> [How High Can You Fly](https://open.spotify.com/track/7xbAFTNPV0edhoAu4UQwKb) — Ween
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
