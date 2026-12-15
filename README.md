@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-14 06:02:59 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-15 12:26:07 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d0000485109ecd64bc2fea76fa27108d8" alt="Album Cover" width="48" height="48" /> [Alcan Road](https://open.spotify.com/track/0EF1hrI0LKOtzuJVCNRn6s) — Ween
-2. <img src="https://i.scdn.co/image/ab67616d00004851e5cf06ced0b837c6f16c5a6a" alt="Album Cover" width="48" height="48" /> [How High Can You Fly](https://open.spotify.com/track/7xbAFTNPV0edhoAu4UQwKb) — Ween
+1. <img src="https://i.scdn.co/image/ab67616d000048510de9abdbb90099d470dfad16" alt="Album Cover" width="48" height="48" /> [If You Know Me](https://open.spotify.com/track/1QnFKAPgZ7GI9sYITPuYyL) — Hudson Freeman
+2. <img src="https://i.scdn.co/image/ab67616d000048519f7045289e0dc19f1d45aa5d" alt="Album Cover" width="48" height="48" /> [Emperor XIII in Shades - Live at Carnegie Hall](https://open.spotify.com/track/6UIqRlYsnQVpWzCD1GkoeX) — Cameron Winter
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
