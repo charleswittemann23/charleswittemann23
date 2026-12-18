@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-18 17:57:17 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-18 20:17:51 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [Quiereme](https://open.spotify.com/track/16WxbPKGXnphCK8UsilodJ) — LATIN MAFIA, Fred again.., bby
-2. <img src="https://i.scdn.co/image/ab67616d000048518428819421da0e29c79f426b" alt="Album Cover" width="48" height="48" /> [Where's Your Love Now](https://open.spotify.com/track/68GTCtfuhdkJurRQAvF7r8) — This Is Lorelei
+1. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [benjy chord](https://open.spotify.com/track/0CqcwokM0htaDhHiLT59TV) — Fred again.., LATIN MAFIA
+2. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [Bonita](https://open.spotify.com/track/1lDvpSd6ilcUvvKpPWvlL0) — LATIN MAFIA, Fred again..
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
