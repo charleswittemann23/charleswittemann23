@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-18 20:17:51 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-19 19:29:39 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [benjy chord](https://open.spotify.com/track/0CqcwokM0htaDhHiLT59TV) — Fred again.., LATIN MAFIA
-2. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [Bonita](https://open.spotify.com/track/1lDvpSd6ilcUvvKpPWvlL0) — LATIN MAFIA, Fred again..
+1. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [Natural Mystic](https://open.spotify.com/track/5uqQyRJV8qLt8zEqnvsBVK) — Bob Marley & The Wailers
+2. <img src="https://i.scdn.co/image/ab67616d000048517d93116a6bcbd2ec3c79b062" alt="Album Cover" width="48" height="48" /> [Lady Writer](https://open.spotify.com/track/3mwFncaI2HBczQ92GP9MQF) — Dire Straits
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
