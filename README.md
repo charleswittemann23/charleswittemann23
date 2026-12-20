@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-19 19:29:39 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-20 19:46:19 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [Natural Mystic](https://open.spotify.com/track/5uqQyRJV8qLt8zEqnvsBVK) — Bob Marley & The Wailers
-2. <img src="https://i.scdn.co/image/ab67616d000048517d93116a6bcbd2ec3c79b062" alt="Album Cover" width="48" height="48" /> [Lady Writer](https://open.spotify.com/track/3mwFncaI2HBczQ92GP9MQF) — Dire Straits
+1. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [Guiltiness](https://open.spotify.com/track/4MHQMv9mMV6Bf8F4B702WR) — Bob Marley & The Wailers
+2. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [So Much Things To Say](https://open.spotify.com/track/2ULRNZ4FbMQj4FVpFkUmNM) — Bob Marley & The Wailers
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
