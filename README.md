@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-20 19:46:19 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-21 22:49:48 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [Guiltiness](https://open.spotify.com/track/4MHQMv9mMV6Bf8F4B702WR) — Bob Marley & The Wailers
-2. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [So Much Things To Say](https://open.spotify.com/track/2ULRNZ4FbMQj4FVpFkUmNM) — Bob Marley & The Wailers
+1. <img src="https://i.scdn.co/image/ab67616d0000485109ecd64bc2fea76fa27108d8" alt="Album Cover" width="48" height="48" /> [Tried And True](https://open.spotify.com/track/5RmC5yrwoedDmlRKTL8tQp) — Ween
+2. <img src="https://i.scdn.co/image/ab67616d000048519eb39412ac03eb70cd2a8ddc" alt="Album Cover" width="48" height="48" /> [Carry Me Ohio](https://open.spotify.com/track/6sNT5PF1SjTYgMiAIQGYMd) — Sun Kil Moon
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
