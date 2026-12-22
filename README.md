@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-21 22:49:48 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-22 21:13:58 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d0000485109ecd64bc2fea76fa27108d8" alt="Album Cover" width="48" height="48" /> [Tried And True](https://open.spotify.com/track/5RmC5yrwoedDmlRKTL8tQp) — Ween
-2. <img src="https://i.scdn.co/image/ab67616d000048519eb39412ac03eb70cd2a8ddc" alt="Album Cover" width="48" height="48" /> [Carry Me Ohio](https://open.spotify.com/track/6sNT5PF1SjTYgMiAIQGYMd) — Sun Kil Moon
+1. <img src="https://i.scdn.co/image/ab67616d000048517e19615aa35fa4a63caf6fd6" alt="Album Cover" width="48" height="48" /> [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) — Frost Children, Kim Petras
+2. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [I wish it wasnt](https://open.spotify.com/track/66llMuph47aM5zX3PfOWWS) — Fred again.., LATIN MAFIA
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
