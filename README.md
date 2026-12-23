@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-22 21:13:58 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-23 21:03:18 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048517e19615aa35fa4a63caf6fd6" alt="Album Cover" width="48" height="48" /> [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) — Frost Children, Kim Petras
-2. <img src="https://i.scdn.co/image/ab67616d000048512fe1ee03a5bed6b4a2e73296" alt="Album Cover" width="48" height="48" /> [I wish it wasnt](https://open.spotify.com/track/66llMuph47aM5zX3PfOWWS) — Fred again.., LATIN MAFIA
+1. <img src="https://i.scdn.co/image/ab67616d00004851de7f63aa10d8a915a55a5d8c" alt="Album Cover" width="48" height="48" /> [the cops are coming](https://open.spotify.com/track/4IViFyKauIND88zk5PINcQ) — Junior Mesa
+2. <img src="https://i.scdn.co/image/ab67616d0000485148473ebc10dfa3cf74da92c6" alt="Album Cover" width="48" height="48" /> [Impossible Germany](https://open.spotify.com/track/6L0BBPYeWnaQJeDa0ox0IA) — Wilco
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
