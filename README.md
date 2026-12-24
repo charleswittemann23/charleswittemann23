@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-23 21:03:18 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-24 20:59:59 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851de7f63aa10d8a915a55a5d8c" alt="Album Cover" width="48" height="48" /> [the cops are coming](https://open.spotify.com/track/4IViFyKauIND88zk5PINcQ) — Junior Mesa
-2. <img src="https://i.scdn.co/image/ab67616d0000485148473ebc10dfa3cf74da92c6" alt="Album Cover" width="48" height="48" /> [Impossible Germany](https://open.spotify.com/track/6L0BBPYeWnaQJeDa0ox0IA) — Wilco
+1. <img src="https://i.scdn.co/image/ab67616d000048510a52e1f5e6147d83b2e396bf" alt="Album Cover" width="48" height="48" /> [TOMMY HEELFIGER](https://open.spotify.com/track/1VFUgYyrYuQvpHy0ft7VkM) — Westside Gunn, Stove God Cooks
+2. <img src="https://i.scdn.co/image/ab67616d000048510a52e1f5e6147d83b2e396bf" alt="Album Cover" width="48" height="48" /> [MARTIN 4SESE](https://open.spotify.com/track/095pd8upWcHSTMxBXJIg1p) — Westside Gunn, Rome Streetz, Nas
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
