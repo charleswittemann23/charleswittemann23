@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-24 20:59:59 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-25 21:05:30 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048510a52e1f5e6147d83b2e396bf" alt="Album Cover" width="48" height="48" /> [TOMMY HEELFIGER](https://open.spotify.com/track/1VFUgYyrYuQvpHy0ft7VkM) — Westside Gunn, Stove God Cooks
-2. <img src="https://i.scdn.co/image/ab67616d000048510a52e1f5e6147d83b2e396bf" alt="Album Cover" width="48" height="48" /> [MARTIN 4SESE](https://open.spotify.com/track/095pd8upWcHSTMxBXJIg1p) — Westside Gunn, Rome Streetz, Nas
+1. <img src="https://i.scdn.co/image/ab67616d00004851440a6d463f00647ad8c6c7c3" alt="Album Cover" width="48" height="48" /> [Chestnut](https://open.spotify.com/track/0hUkNlRs1pnIR4z6UPoxB6) — This Is Lorelei
+2. <img src="https://i.scdn.co/image/ab67616d000048518b048b6486231cca4766a076" alt="Album Cover" width="48" height="48" /> [Dream police](https://open.spotify.com/track/7gvh80lWlcPBsbctsWoIBJ) — Mk.gee
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
