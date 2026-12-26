@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-25 21:05:30 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-26 19:54:59 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d00004851440a6d463f00647ad8c6c7c3" alt="Album Cover" width="48" height="48" /> [Chestnut](https://open.spotify.com/track/0hUkNlRs1pnIR4z6UPoxB6) — This Is Lorelei
-2. <img src="https://i.scdn.co/image/ab67616d000048518b048b6486231cca4766a076" alt="Album Cover" width="48" height="48" /> [Dream police](https://open.spotify.com/track/7gvh80lWlcPBsbctsWoIBJ) — Mk.gee
+1. <img src="https://i.scdn.co/image/ab67616d000048517e19615aa35fa4a63caf6fd6" alt="Album Cover" width="48" height="48" /> [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) — Frost Children, Kim Petras
+2. <img src="https://i.scdn.co/image/ab67616d00004851c432d23c2b613afbd517fa78" alt="Album Cover" width="48" height="48" /> [Parapet](https://open.spotify.com/track/1UtoWvSd1GdKLk5mbsbTIh) — @
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
