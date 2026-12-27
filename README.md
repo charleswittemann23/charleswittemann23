@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-26 19:54:59 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-27 20:20:34 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048517e19615aa35fa4a63caf6fd6" alt="Album Cover" width="48" height="48" /> [Flaurrr](https://open.spotify.com/track/6NVPqZgAzkD3RmDRthNOqt) — Frost Children, Kim Petras
-2. <img src="https://i.scdn.co/image/ab67616d00004851c432d23c2b613afbd517fa78" alt="Album Cover" width="48" height="48" /> [Parapet](https://open.spotify.com/track/1UtoWvSd1GdKLk5mbsbTIh) — @
+1. <img src="https://i.scdn.co/image/ab67616d00004851447ee795412bf7b32a96374c" alt="Album Cover" width="48" height="48" /> [fuck the world](https://open.spotify.com/track/2Zb6A64itGg4tmzrQozSDN) — meat computer
+2. <img src="https://i.scdn.co/image/ab67616d00004851d7f3e4d143c198d3542a775d" alt="Album Cover" width="48" height="48" /> [The Heathen](https://open.spotify.com/track/6fSw5kFn0JBsuTygV0Rnrq) — Bob Marley & The Wailers
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
