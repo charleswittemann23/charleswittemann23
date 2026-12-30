@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-29 21:59:52 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-30 23:48:24 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048517642addd573054269cb9a577" alt="Album Cover" width="48" height="48" /> [Blood](https://open.spotify.com/track/5qKD8WTc5qIZW96rIcgzXE) — mary in the junkyard
-2. <img src="https://i.scdn.co/image/ab67616d00004851d270b3b17cbdfcc0b971ef2a" alt="Album Cover" width="48" height="48" /> [Ache](https://open.spotify.com/track/0m1x0v0ieuwWBi5Vi5pucs) — Chanel Beads
+1. <img src="https://i.scdn.co/image/ab67616d0000485153879eed0a967c5ff630f6c2" alt="Album Cover" width="48" height="48" /> [I See Myself (Live)](https://open.spotify.com/track/2LnVHYu6vJJBLQEZP4WY6r) — Geese
+2. <img src="https://i.scdn.co/image/ab67616d00004851b531078d492e66c0eabf7b2a" alt="Album Cover" width="48" height="48" /> [Uppercut](https://open.spotify.com/track/49REbj6QknrT5FoCpWEvTg) — Arthur Fabbro
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
