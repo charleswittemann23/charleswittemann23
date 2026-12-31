@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-30 23:48:24 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2026-12-31 21:42:26 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d0000485153879eed0a967c5ff630f6c2" alt="Album Cover" width="48" height="48" /> [I See Myself (Live)](https://open.spotify.com/track/2LnVHYu6vJJBLQEZP4WY6r) — Geese
-2. <img src="https://i.scdn.co/image/ab67616d00004851b531078d492e66c0eabf7b2a" alt="Album Cover" width="48" height="48" /> [Uppercut](https://open.spotify.com/track/49REbj6QknrT5FoCpWEvTg) — Arthur Fabbro
+1. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [Break Out Corporate Tag (feat. Ryoji Ikeda & Portraits Of Tracy)](https://open.spotify.com/track/7GT3d10nehZesab6A1hGjX) — The Avalanches, Ryoji Ikeda, Portraits Of Tracy
+2. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [One More Fantasy (feat. Carly Simon)](https://open.spotify.com/track/0vSD3bXftF6YIzDV8VdYLq) — The Avalanches, Carly Simon
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
