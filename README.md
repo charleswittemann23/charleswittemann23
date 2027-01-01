@@ -55,10 +55,10 @@ Here are some ideas to get you started:
 
 
 
-## 🎧 Songs of the Day (Last Updated at: 2026-12-31 21:42:26 UTC)
+## 🎧 Songs of the Day (Last Updated at: 2027-01-01 21:56:43 UTC)
 
 <!--SPOTIFY_START-->
-1. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [Break Out Corporate Tag (feat. Ryoji Ikeda & Portraits Of Tracy)](https://open.spotify.com/track/7GT3d10nehZesab6A1hGjX) — The Avalanches, Ryoji Ikeda, Portraits Of Tracy
-2. <img src="https://i.scdn.co/image/ab67616d000048514d100df0be7285a2f1176c7a" alt="Album Cover" width="48" height="48" /> [One More Fantasy (feat. Carly Simon)](https://open.spotify.com/track/0vSD3bXftF6YIzDV8VdYLq) — The Avalanches, Carly Simon
+1. <img src="https://i.scdn.co/image/ab67616d000048510f3addbb970933e156898fc7" alt="Album Cover" width="48" height="48" /> [Who The Cap Fit](https://open.spotify.com/track/1vkca36OC6H8lphCiudlkU) — Bob Marley & The Wailers
+2. <img src="https://i.scdn.co/image/ab67616d0000485165b205deae1a3875ab61cd27" alt="Album Cover" width="48" height="48" /> [Let Me Get My One](https://open.spotify.com/track/3SGrRuriJGGFYVSsUvwuAz) — Teezo Touchdown
 <!--SPOTIFY_END-->
 ![](https://komarev.com/ghpvc/?username=charleswittemann23&color=blue&style=for-the-badge)
